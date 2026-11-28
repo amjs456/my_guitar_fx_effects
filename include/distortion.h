@@ -4,7 +4,7 @@
 #include <stdint.h>
 
 typedef struct {
-    float gain_db;
+    int gain_db;
 } distortion_args_t;
 
 #endif
