@@ -1,6 +1,8 @@
 #include "tuner_ui.h"
 
+#include "layouts/flex/lv_flex.h"
 #include "lvgl.h"
+#include "misc/lv_area.h"
 #include "tuner.h"
 
 QueueHandle_t tuner_result_queue_handle;
@@ -38,20 +40,16 @@ static void tuner_update_cb(lv_timer_t *timer){
 }
 
 lv_obj_t *tuner_ui_create(lv_obj_t *parent, void *args){
+    tuner_arg_t *tuner_args = (tuner_arg_t *)args;
+    tuner_result_queue_handle = tuner_args->queue_handle;
 
     lv_obj_t *container = lv_obj_create(parent);
     lv_obj_set_name(container, "Tuner");
-
-    lv_obj_t *title_lbl = lv_label_create(container);
-    lv_label_set_text(title_lbl, "Tuner");
-
-    tuner_arg_t *tuner_args = (tuner_arg_t *)args;
-    tuner_result_queue_handle = tuner_args->queue_handle;
-    //lv_obj_t *tuner_mode_lbl = lv_label_create(tuner_container);
-    //lv_label_set_text(tuner_mode_lbl, args->tuning);
+    lv_obj_set_size(container, lv_pct(100), LV_SIZE_CONTENT);
+    lv_obj_set_flex_flow(container, LV_FLEX_FLOW_COLUMN);
     
     lv_obj_t *tuner_result_container = lv_obj_create(container);
-    lv_obj_set_style_pad_all(tuner_result_container, 0, 0);
+    lv_obj_set_size(tuner_result_container, lv_pct(100), LV_SIZE_CONTENT);
     lv_obj_set_flex_flow(tuner_result_container, LV_FLEX_FLOW_COLUMN);
     lv_obj_center(tuner_result_container);
 
