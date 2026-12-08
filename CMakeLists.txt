@@ -5,9 +5,9 @@ idf_component_register(
         "src/effects/tuner.c"
         "src/effects/delay.c"
         "src/effects/distortion.c" 
-        "src/tuner_ui.c" 
-        "src/delay_ui.c"
-        "src/distortion_ui.c"
+        "src/ui/tuner_ui.c" 
+        "src/ui/delay_ui.c"
+        "src/ui/distortion_ui.c"
                     
     INCLUDE_DIRS 
         "include"
