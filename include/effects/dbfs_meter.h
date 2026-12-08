@@ -13,4 +13,6 @@ typedef struct {
     QueueHandle_t queue_handle;
 } dbfs_meter_args_t;
 
+float dbfs_meter(float data, void *args);
+
 #endif

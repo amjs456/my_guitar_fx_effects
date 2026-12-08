@@ -1,7 +1,7 @@
-#include "distortion_ui.h"
+#include "ui/distortion_ui.h"
 
 #include "core/lv_obj.h"
-#include "distortion.h"
+#include "effects/distortion.h"
 #include "layouts/flex/lv_flex.h"
 #include "misc/lv_area.h"
 #include "my_guitar_fx_ui_types.h"

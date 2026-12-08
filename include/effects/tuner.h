@@ -20,4 +20,6 @@ typedef struct {
     float diff_cent;
 } TuningResult;
 
+float tuner(float data, void *args);
+
 #endif

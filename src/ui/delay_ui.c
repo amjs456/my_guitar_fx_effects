@@ -1,7 +1,7 @@
-#include "delay_ui.h"
+#include "ui/delay_ui.h"
 
 #include "lvgl.h"
-#include "delay.h"
+#include "effects/delay.h"
 #include "misc/lv_area.h"
 #include "my_guitar_fx_ui_types.h"
 #include "slider.h"

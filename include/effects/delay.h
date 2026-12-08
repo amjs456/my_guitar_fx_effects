@@ -9,4 +9,6 @@ typedef struct {
     int mix;
 } delay_args_t;
 
+float delay(float data, void *args);
+
 #endif

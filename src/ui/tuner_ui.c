@@ -1,9 +1,9 @@
-#include "tuner_ui.h"
+#include "ui/tuner_ui.h"
 
 #include "layouts/flex/lv_flex.h"
 #include "lvgl.h"
 #include "misc/lv_area.h"
-#include "tuner.h"
+#include "effects/tuner.h"
 
 QueueHandle_t tuner_result_queue_handle;
 lv_obj_t *target_note_lbl;
