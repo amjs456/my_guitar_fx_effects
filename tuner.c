@@ -204,7 +204,7 @@ float tuner(float data, void *args){
     fft_task_args.tuner_arg = tuner_arg;
 
     if(!initialized){
-        BaseType_t ret = xTaskCreate(fft_task, "fft_task", 4906, &fft_task_args, 5, &fft_task_handle);
+        BaseType_t ret = xTaskCreate(fft_task, "fft_task", 4906, &fft_task_args, 3, &fft_task_handle);
         if(ret == pdPASS){
             initialized = true;
         } else {
