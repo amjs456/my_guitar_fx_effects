@@ -1,6 +1,5 @@
 idf_component_register(
     SRCS
-        "my_guitar_fx_effects.c" 
         "src/effects/dbfs_meter.c"
         "src/effects/tuner.c"
         "src/effects/delay.c"
